@@ -1,0 +1,15 @@
+# generated question bank (derived from the ULC bank — do not redistribute)
+questions.jsonl
+
+# personal study state
+attempts.jsonl
+study/
+
+# training material
+*.pdf
+*.ppsx
+*.pptx
+
+__pycache__/
+*.pyc
+.DS_Store
